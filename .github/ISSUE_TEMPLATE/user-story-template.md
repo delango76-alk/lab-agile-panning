@@ -1,14 +1,13 @@
 ---
-name: User Story
-about: User story description
+name: User Story Template
+about: User Story Template
 title: ''
 labels: ''
 assignees: ''
 
 ---
 
-User story description
- **As a** [role]  
+**As a** [role]  
  **I need** [function]  
  **So that** [benefit]  
    
